@@ -1,0 +1,58 @@
+@charset "UTF-8";
+/* comentário de varias linhas
+*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+}
+
+header {
+  background-color: #5f0f40;
+  text-align: center;
+}
+header ul {
+  display: flex;
+  list-style: none;
+  border: solid;
+  justify-content: space-around;
+  padding: 20px;
+}
+header a {
+  text-decoration: none;
+  color: #f8f9fa;
+  padding: 5px;
+}
+header .título {
+  color: #f8f9fa;
+  font-family: "Gravitas One", serif;
+  font-size: 3rem;
+}
+
+main {
+  background-color: gray;
+}
+main .card {
+  width: 50vw;
+  background-color: aqua;
+}
+main .card img {
+  width: 90%;
+}
+main .card h2 {
+  font-weight: 400;
+}
+main .card #btn1 {
+  background-color: purple;
+}
+main .banner {
+  background-image: url("https://img.freepik.com/vetores-gratis/cartaz-de-tempo-de-filme-de-cinema-horizontal-realista-com-carretel-de-badalo-de-bilhetes-de-lanches-de-oculos-3d-em-fundo-azul-com-ilustracao-vetorial-bokeh_1284-77013.jpg");
+  height: 40vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}/*# sourceMappingURL=style.css.map */

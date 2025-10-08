@@ -1,0 +1,73 @@
+// seletor{propriedade:valor;}
+/* comentário de varias linhas
+*/
+
+// *= seletor global, ou seja, estou selecionando a página inteira
+
+// RESET
+* {
+    margin: 0;
+    // MARGIN= espaçamento externo das tags, foram zerados, ou seja, não tem mais espaçamento entre as tags
+    padding: 0;
+    // PADDING= espaçamento interno das tags, foram zerados, ou seja, não tem mais espaçamento interno das tags
+    box-sizing: border-box;
+    //BOX-SIZING:BORDER-BOX= Faz o cálculo automático dos tamanhos dos elementos, ou seja, não precisa somar os pixels
+}
+
+body {
+    //FONT-FAMILY= define a fonte que será usada no texto
+    font-family: "Montserrat", sans-serif;
+}
+
+header {
+    background-color: #5f0f40;
+
+    ul{
+        //DISPLAY= ativa o flexbox e alinha os itens um ao lado do outro
+        display: flex;
+        //LIST-STYLE= retira o estilo da lista, ou seja, tirou as bolinhas ao lado do item
+        list-style: none;
+        border: solid;
+        //JUSTIFY-CONTENT= propriedade que ajusta no eixo horizontal
+        justify-content: space-around;
+        padding: 20px;
+    }
+
+    //TEXT-ALIGN= alinhar o texto
+    text-align: center;
+
+    a {
+        text-decoration: none;
+        //TEXT-DECORATION: NONE= retira a linha embaixo da palavra
+        color: #f8f9fa;
+        padding: 5px;
+    }
+
+    // .CLASS= seletor especifico e pode ser usado em varios (pelo nome)
+    .título {
+        color: #f8f9fa;
+        font-family: "Gravitas One", serif;
+        //FONT-SIZE= tamanho da fonte
+        font-size: 3rem;
+    }
+}
+
+main {
+    background-color: gray;
+    .card {
+        width: 50vw;
+        background-color: aqua;
+        img {width: 90%;}
+        h2 {font-weight: 400;}
+        //FONT-WEIGHT= peso da fonte, ou seja, espessura da fonte
+        #btn1 {background-color: purple;}
+        // #ID= seletor especifico porém só pode ser usado uma vez (pelo nome = CPF)
+    }
+    .banner{
+        background-image: url("https://img.freepik.com/vetores-gratis/cartaz-de-tempo-de-filme-de-cinema-horizontal-realista-com-carretel-de-badalo-de-bilhetes-de-lanches-de-oculos-3d-em-fundo-azul-com-ilustracao-vetorial-bokeh_1284-77013.jpg");
+        height: 40vh;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+}

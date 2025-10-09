@@ -22,8 +22,8 @@ body {
 header {
     background-color: #5f0f40;
 
-    ul{
-        //DISPLAY= ativa o flexbox e alinha os itens um ao lado do outro
+    ul {
+        //DISPLAY FLEX= ativa o flexbox e alinha os itens um ao lado do outro
         display: flex;
         //LIST-STYLE= retira o estilo da lista, ou seja, tirou as bolinhas ao lado do item
         list-style: none;
@@ -54,20 +54,38 @@ header {
 
 main {
     background-color: gray;
-    .card {
-        width: 50vw;
-        background-color: aqua;
-        img {width: 90%;}
-        h2 {font-weight: 400;}
-        //FONT-WEIGHT= peso da fonte, ou seja, espessura da fonte
-        #btn1 {background-color: purple;}
-        // #ID= seletor especifico porém só pode ser usado uma vez (pelo nome = CPF)
-    }
-    .banner{
+
+    .banner {
         background-image: url("https://img.freepik.com/vetores-gratis/cartaz-de-tempo-de-filme-de-cinema-horizontal-realista-com-carretel-de-badalo-de-bilhetes-de-lanches-de-oculos-3d-em-fundo-azul-com-ilustracao-vetorial-bokeh_1284-77013.jpg");
         height: 40vh;
         background-size: cover;
         background-position: center;
         background-repeat: no-repeat;
     }
+
+    .card {
+        img {width: 20vw;
+        height: 400px;}
+        h2 {font-weight: 400;}
+        //FONT-WEIGHT= peso da fonte, ou seja, espessura da fonte
+        #btn1 {background-color: purple;}
+        // #ID= seletor especifico porém só pode ser usado uma vez (pelo nome = CPF)
+    }
+
+    #filmes {
+        display: flex;
+        //DISPLAY BLOCK= não deixa colocar uma ao lado da outro
+        //DISPLAY INLINE= pode colocar uma ao lado da outra, porém não consegue colocar padding
+        //DISPLAY INLINE-BLOCK= pode colocar uma ao lado da outra, porém consegue colocar padding
+        justify-content: center;
+        gap: 50px;
+        border: solid;
+        align-items: center;
+        //ALIGN-ITEMS= ajusta no eixo horizontal
+        height: 100vh;
+        flex-wrap: wrap;
+        //FLEX-WRAP= ajusta os itens para caber na horizontal (como ajuste de texto no word)
+        padding: 40px 0;
+    }
+
 }

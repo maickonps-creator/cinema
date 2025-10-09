@@ -36,12 +36,16 @@ header .título {
 main {
   background-color: gray;
 }
-main .card {
-  width: 50vw;
-  background-color: aqua;
+main .banner {
+  background-image: url("https://img.freepik.com/vetores-gratis/cartaz-de-tempo-de-filme-de-cinema-horizontal-realista-com-carretel-de-badalo-de-bilhetes-de-lanches-de-oculos-3d-em-fundo-azul-com-ilustracao-vetorial-bokeh_1284-77013.jpg");
+  height: 40vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 main .card img {
-  width: 90%;
+  width: 20vw;
+  height: 400px;
 }
 main .card h2 {
   font-weight: 400;
@@ -49,10 +53,13 @@ main .card h2 {
 main .card #btn1 {
   background-color: purple;
 }
-main .banner {
-  background-image: url("https://img.freepik.com/vetores-gratis/cartaz-de-tempo-de-filme-de-cinema-horizontal-realista-com-carretel-de-badalo-de-bilhetes-de-lanches-de-oculos-3d-em-fundo-azul-com-ilustracao-vetorial-bokeh_1284-77013.jpg");
-  height: 40vh;
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
+main #filmes {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  border: solid;
+  align-items: center;
+  height: 100vh;
+  flex-wrap: wrap;
+  padding: 40px 0;
 }/*# sourceMappingURL=style.css.map */
